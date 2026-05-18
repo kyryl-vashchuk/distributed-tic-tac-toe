@@ -1,0 +1,11 @@
+{
+  "id": "00000000-0000-0000-0000-000000000001",
+  "gameId": "00000000-0000-0000-0000-000000000001",
+  "playerCrossName": "Ada X",
+  "playerNoughtName": "Linus O",
+  "currentTurn": "CROSS",
+  "status": "CREATED",
+  "gameStatus": "IN_PROGRESS",
+  "winner": null,
+  "boardCells": "---------"
+}

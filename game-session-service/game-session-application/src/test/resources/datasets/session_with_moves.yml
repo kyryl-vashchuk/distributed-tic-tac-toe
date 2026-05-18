@@ -1,0 +1,37 @@
+game_sessions:
+  - id: "00000000-0000-0000-0000-000000000001"
+    game_id: "00000000-0000-0000-0000-000000000002"
+    player_cross_name: "Ada X"
+    player_nought_name: "Linus O"
+    current_turn: "NOUGHT"
+    status: "IN_PROGRESS"
+    game_status: "IN_PROGRESS"
+    winner: null
+    board_cells: "----X----"
+    created_at: "2025-01-01 00:00:00"
+    last_updated_at: "2025-01-01 00:00:00"
+    version: 1
+session_moves:
+  - id: "00000000-0000-0000-0000-000000000010"
+    session_id: "00000000-0000-0000-0000-000000000001"
+    game_id: "00000000-0000-0000-0000-000000000002"
+    move_number: 1
+    player_name: "Ada X"
+    cell: "CROSS"
+    position: 4
+    result_status: "IN_PROGRESS"
+    board_cells_before_move: "---------"
+    board_cells_after_move: "----X----"
+    created_at: "2025-01-01 00:00:01"
+    last_updated_at: "2025-01-01 00:00:01"
+    version: 0
+session_processing:
+  - id: "00000000-0000-0000-0000-0000000000a1"
+    session_id: "00000000-0000-0000-0000-000000000001"
+    taken_for_processing: false
+    taken_for_processing_at: null
+    available_for_processing_at: null
+    processing_attempts: 0
+    created_at: "2025-01-01 00:00:00"
+    last_updated_at: "2025-01-01 00:00:01"
+    version: 1

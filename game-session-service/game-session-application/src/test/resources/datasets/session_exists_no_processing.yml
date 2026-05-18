@@ -1,0 +1,15 @@
+game_sessions:
+  - id: "00000000-0000-0000-0000-000000000001"
+    game_id: "00000000-0000-0000-0000-000000000002"
+    player_cross_name: "Ada X"
+    player_nought_name: "Linus O"
+    current_turn: "CROSS"
+    status: "IN_PROGRESS"
+    game_status: "IN_PROGRESS"
+    winner: null
+    board_cells: "---------"
+    created_at: "2025-01-01 00:00:00"
+    last_updated_at: "2025-01-01 00:00:00"
+    version: 0
+session_moves: []
+session_processing: []

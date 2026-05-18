@@ -1,0 +1,13 @@
+rootProject.name = 'game-session-service'
+
+include 'game-session-common'
+include 'game-session-session-base'
+include 'game-session-move-record-base'
+include 'game-session-processing-state-base'
+include 'game-session-dao-common'
+include 'game-session-session-dao'
+include 'game-session-move-record-dao'
+include 'game-session-processing-state-dao'
+include 'game-session-game-engine-client'
+include 'game-session-rest'
+include 'game-session-application'

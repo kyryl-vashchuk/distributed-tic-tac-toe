@@ -1,0 +1,4 @@
+cacheConnection: false
+cacheTableNames: false
+properties:
+  datatypeFactory: org.dbunit.ext.postgresql.PostgresqlDataTypeFactory

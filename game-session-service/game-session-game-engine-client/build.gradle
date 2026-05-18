@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(':game-session-session-base')
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.retry:spring-retry:2.0.12'
+}

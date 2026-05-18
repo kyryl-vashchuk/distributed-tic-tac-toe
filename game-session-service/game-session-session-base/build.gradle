@@ -1,0 +1,9 @@
+dependencies {
+    api project(':game-session-common')
+    api project(':game-session-move-record-base')
+    api project(':game-session-processing-state-base')
+    implementation 'org.springframework:spring-context'
+    implementation 'org.springframework:spring-tx'
+    implementation 'org.slf4j:slf4j-api'
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+}

@@ -1,0 +1,10 @@
+game_sessions:
+  - id: "00000000-0000-0000-0000-000000000001"
+    game_id: "00000000-0000-0000-0000-000000000002"
+    player_cross_name: "Ada X"
+    player_nought_name: "Linus O"
+    current_turn: null
+    status: "COMPLETED"
+    game_status: "WIN"
+    winner: "CROSS"
+    board_cells: "XXX------"

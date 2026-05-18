@@ -1,0 +1,67 @@
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Gradle
+.gradle/
+.gradle-home/
+build/
+out/
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Java/Kotlin artifacts
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Node/Vite frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Test and tool caches
+.cache/
+.eslintcache
+.nyc_output/
+test-results/
+playwright-report/
+
+# Docker/local runtime data
+docker/**/data/
+docker/**/volumes/
+*.pid
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo

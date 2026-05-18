@@ -1,0 +1,10 @@
+session_moves:
+  - session_id: "00000000-0000-0000-0000-000000000001"
+    game_id: "00000000-0000-0000-0000-000000000002"
+    move_number: 1
+    player_name: "Ada X"
+    cell: "CROSS"
+    position: 4
+    result_status: "IN_PROGRESS"
+    board_cells_before_move: "---------"
+    board_cells_after_move: "----X----"

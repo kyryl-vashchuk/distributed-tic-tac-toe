@@ -1,0 +1,81 @@
+services:
+
+  postgres:
+    image: postgres:17.10-alpine3.23
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      PGTZ: UTC
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  game-engine-service:
+    build:
+      context: ./game-engine-service
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: tictactoe
+      DB_USERNAME: postgres
+      DB_PASSWORD: postgres
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  game-session-service:
+    build:
+      context: ./game-session-service
+      dockerfile: Dockerfile
+    ports:
+      - "8082:8082"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: game_session
+      DB_USERNAME: postgres
+      DB_PASSWORD: postgres
+      GAME_ENGINE_BASE_URL: http://game-engine-service:8081
+    depends_on:
+      postgres:
+        condition: service_healthy
+      game-engine-service:
+        condition: service_started
+
+  api-gateway:
+    build:
+      context: ./api-gateway
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      GAME_ENGINE_BASE_URL: http://game-engine-service:8081
+      GAME_SESSION_BASE_URL: http://game-session-service:8082
+    depends_on:
+      game-engine-service:
+        condition: service_started
+      game-session-service:
+        condition: service_started
+
+  ui:
+    build:
+      context: ./ui
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    depends_on:
+      api-gateway:
+        condition: service_started
+
+volumes:
+  postgres_data:

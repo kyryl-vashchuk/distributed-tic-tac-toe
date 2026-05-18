@@ -1,0 +1,15 @@
+games:
+  - id: "00000000-0000-0000-0000-000000000001"
+    status: "IN_PROGRESS"
+    current_turn: "CROSS"
+    winner: null
+    created_at: "2025-01-01 00:00:00"
+    last_updated_at: "2025-01-01 00:00:00"
+    version: 0
+boards:
+  - id: "00000000-0000-0000-0000-000000000002"
+    game_id: "00000000-0000-0000-0000-000000000001"
+    cells: "---------"
+    created_at: "2025-01-01 00:00:00"
+    last_updated_at: "2025-01-01 00:00:00"
+    version: 0

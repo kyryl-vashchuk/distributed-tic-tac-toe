@@ -1,0 +1,6 @@
+session_processing:
+  - session_id: "00000000-0000-0000-0000-000000000001"
+    taken_for_processing: false
+    taken_for_processing_at: null
+    available_for_processing_at: null
+    processing_attempts: 0

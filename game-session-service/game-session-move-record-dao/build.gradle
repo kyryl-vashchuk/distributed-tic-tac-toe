@@ -1,0 +1,6 @@
+dependencies {
+    api project(':game-session-move-record-base')
+    api project(':game-session-dao-common')
+    implementation 'org.springframework.boot:spring-boot-starter-data-jdbc'
+    runtimeOnly 'org.postgresql:postgresql'
+}

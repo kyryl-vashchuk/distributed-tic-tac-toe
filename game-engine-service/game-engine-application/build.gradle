@@ -1,0 +1,31 @@
+plugins {
+    id 'org.springframework.boot'
+}
+
+dependencyManagement {
+    dependencies {
+        dependencySet(group: 'org.apache.groovy', version: '4.0.22') {
+            entry 'groovy'
+            entry 'groovy-json'
+            entry 'groovy-xml'
+            entry 'groovy-nio'
+            entry 'groovy-templates'
+        }
+    }
+}
+
+dependencies {
+    implementation project(':game-engine-rest')
+    implementation project(':game-engine-game-dao')
+    implementation project(':game-engine-board-dao')
+    implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.springframework.boot:spring-boot-flyway'
+    implementation 'org.flywaydb:flyway-core'
+    implementation 'org.flywaydb:flyway-database-postgresql'
+
+    testImplementation 'io.rest-assured:rest-assured:5.5.0'
+    testImplementation 'org.testcontainers:postgresql:1.20.6'
+    testImplementation 'org.assertj:assertj-core'
+    testImplementation 'net.javacrumbs.json-unit:json-unit-assertj:3.5.0'
+    testImplementation 'com.github.database-rider:rider-spring:1.44.0'
+}
