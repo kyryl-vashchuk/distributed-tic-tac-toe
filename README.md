@@ -1,5 +1,7 @@
 # Distributed Tic Tac Toe
 
+**The solution is probably more complex than this app strictly requires, but I preferred to structure it in a scalable way since I wasn't entirely sure which aspects of the implementation were being evaluated.**
+
 Three-component microservices assignment: two Spring Boot services + React UI.
 
 ## Services
